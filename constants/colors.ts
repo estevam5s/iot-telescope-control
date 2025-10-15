@@ -1,0 +1,22 @@
+export default {
+  cyberpunk: {
+    neonPurple: '#B026FF',
+    neonPurpleLight: '#8B5CF6',
+    neonCyan: '#00F0FF',
+    neonCyanDark: '#06B6D4',
+    neonPink: '#FF006E',
+    neonGreen: '#39FF14',
+    darkBg: '#0A0118',
+    darkBg2: '#1A0B2E',
+    darkBg3: '#2D1B4E',
+    glass: 'rgba(255, 255, 255, 0.05)',
+    glassBorder: 'rgba(255, 255, 255, 0.1)',
+    text: '#FFFFFF',
+    textSecondary: '#B8B8D1',
+    textMuted: '#6B6B8D',
+    success: '#39FF14',
+    warning: '#FFD700',
+    error: '#FF006E',
+    shadow: 'rgba(176, 38, 255, 0.3)',
+  },
+};
